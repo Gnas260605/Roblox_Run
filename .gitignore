@@ -1,0 +1,13 @@
+/.agents/
+/creator-docs/
+/SpeedBreakers_UI_Assets_NoBG/
+creator-docs/.git/
+creator-docs/node_modules/
+*.rbxl
+*.rbxlx
+rojo.exe
+*.png
+*.psd
+*.tmp
+Thumbs.db
+.DS_Store
